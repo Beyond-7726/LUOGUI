@@ -1,0 +1,16 @@
+
+streamlit>=1.40,<2.0        # 本地 Web 界面
+pywebview>=6.1              # 桌面原生窗口（Windows 走 Edge WebView2）
+openai>=1.55,<4.0           # OpenAI 兼容协议客户端（对话 / Embedding / Tool Calling）
+httpx>=0.27                 # 多协议直接调用（Anthropic / Gemini 原生接口）
+cryptography>=42.0          # 密钥加密兜底（keyring 不可用时）
+chromadb>=0.5.20,<2.0       # 本地持久化向量库（Stage 3）
+pymupdf>=1.24               # PDF 解析，保留页码（Stage 3）
+python-pptx>=1.0            # PPTX 解析，保留幻灯片编号（Stage 3）
+python-docx>=1.1            # DOCX 解析，保留章节标题（Stage 3）
+fastembed>=0.4              # 本地 Embedding（ONNX，无需 API Key）
+keyring>=25.0               # 系统凭据存储（Windows 凭据管理器 / 钥匙串）
+numpy>=1.26                 # 向量运算
+tiktoken>=0.8               # 文本 token 估算
+jsonschema>=4.21,<5.0       # Tool Registry 参数校验（JSON Schema Draft-7）
+psutil>=5.9
